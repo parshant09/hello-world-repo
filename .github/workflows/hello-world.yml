@@ -3,10 +3,10 @@ on:
   push:
 jobs:
 hello-job:
-name: hello-job
-runs-on: ubuntu-latest
+  name: hello-job
+  runs-on: ubuntu-latest
 steps:
- - name: Echo text
-   run: echo "Hello, world!"
+  - name: Echo text
+    run: echo "Hello, world!"
  
 
